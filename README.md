@@ -1,4 +1,4 @@
-<h1 align="center">
+<!-- <h1 align="center">
   Hello! I am Shirly Rose Montes
   <picture>
     <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fc/512.webp" type="image/webp">
@@ -125,4 +125,4 @@ Portfolio: Coming soon
 
 ---
 
-> Learning, building, and securing technology.
+> Learning, building, and securing technology. -->
